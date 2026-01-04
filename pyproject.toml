@@ -6,6 +6,6 @@ readme = "README.md"
 
 [tool.poetry.dependencies]
 dbt-core = "~=1.9"
-dbt-clickhouse = "~=1.9.2"
+dbt-clickhouse = "~=1.9.7"
 python = "~=3.11.0"
 

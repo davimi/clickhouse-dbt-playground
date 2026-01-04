@@ -1,0 +1,17 @@
+---
+models:
+  - name: model_1
+    config:
+      refreshable:
+        interval: "every 1 minute"
+      engine: MergeTree
+      order_by: index
+      contract:
+        enforced: true
+    columns:
+      - name: index
+        data_type: UInt16
+        description: The index column.
+      - name: rand_string
+        data_type: String
+        description: A random string
